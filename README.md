@@ -8,7 +8,7 @@ using **Amazon Polly**, triggered by **S3 uploads** and orchestrated by **AWS La
 ---
 ---
 
-## ⚙️ AWS Services Used
+## AWS Services Used
 
 | Service | Purpose |
 |---|---|
@@ -20,7 +20,7 @@ using **Amazon Polly**, triggered by **S3 uploads** and orchestrated by **AWS La
 
 ---
 
-## 🚀 How It Works
+## How It Works
 
 1. Upload a `.txt` file to `sourcepollyproject26` S3 bucket
 2. S3 triggers the Lambda function automatically
@@ -30,7 +30,7 @@ using **Amazon Polly**, triggered by **S3 uploads** and orchestrated by **AWS La
 
 ---
 
-## 🛠️ Setup Instructions
+## Setup Instructions
 
 ### 1. Create S3 Buckets
 - `sourcepollyproject26` — for input `.txt` files
