@@ -6,7 +6,6 @@ using **Amazon Polly**, triggered by **S3 uploads** and orchestrated by **AWS La
 ---
 <img width="1076" height="528" alt="Screenshot From 2026-05-15 14-09-18" src="https://github.com/user-attachments/assets/071fd24d-0b17-43a2-987c-f770642d7628" />
 ---
----
 
 ## AWS Services Used
 
@@ -116,7 +115,16 @@ Attach the following policy to your Lambda execution role:
 
 ---
 
+## Appendix
+
+<img width="1060" height="379" alt="Screenshot From 2026-05-15 14-31-01" src="https://github.com/user-attachments/assets/8e32cd4e-2af5-4f01-a016-18f7c5331e33" />
+<img width="1746" height="435" alt="Screenshot From 2026-05-15 15-20-24" src="https://github.com/user-attachments/assets/134f769c-866c-45b6-9da4-bca6f0f6a3bc" />
+<img width="1746" height="435" alt="Screenshot From 2026-05-15 15-20-32" src="https://github.com/user-attachments/assets/498cc516-61a0-4089-9ebd-d405eb46d8f7" />
+<img width="1632" height="741" alt="Screenshot From 2026-05-15 15-21-02" src="https://github.com/user-attachments/assets/6dccbe22-a9ab-49f8-a426-b7f0763b92c5" />
+
+---
+
 ## Author
 
-Your Name  
+Shuvam Khanal 
 [GitHub Profile](https://github.com/suuwam)
